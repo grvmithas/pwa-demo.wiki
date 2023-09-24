@@ -5,3 +5,10 @@ MDN Article on the Web App Manifest (includes List of all Properties): https://d
 **A detailed Web App Manifest Explanation by Google:** https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/
 **More about the "Web App Install Banner" (including Requirements)**: https://developers.google.com/web/fundamentals/engage-and-retain/app-install-banners/
 
+**Are Service Workers Ready? **- Check Browser Support: https://jakearchibald.github.io/isserviceworkerready/
+
+**Setting up Remote Debugging on Chrome**: https://developers.google.com/web/tools/chrome-devtools/remote-debugging/
+
+**Getting that "Web App Install Banner"**: https://developers.google.com/web/fundamentals/engage-and-retain/app-install-banners/
+
+**Getting Started with Service Workers** : https://developers.google.com/web/fundamentals/getting-started/primers/service-workers
