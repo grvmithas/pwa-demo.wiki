@@ -32,3 +32,21 @@ This is actually not Service Worker specific, it applies to all Web Workers.
 **What's the difference between Web Workers and Service Workers?**
 
 Service Workers are a special type of Web Workers. Web Workers also run on a background thread, decoupled from the DOM. They don't keep on living after the page is closed though. The Service Worker on the other hand, keeps on running (depending on the operating system) and also is decoupled from an individual page. 
+
+
+"**On Demand Caching**
+
+Caching can be on demand like save the version of a page on button click event using cache api. Cache.open("new cache key").then(cache=>cache.add("https://call-to-the-method-that-updated-the-page"))
+
+``
+function onSaveButtonClicked(event) {
+  console.log('clicked');
+  if ('caches' in window) {
+    caches.open('user-requested')
+      .then(function (cache) {
+        cache.add('https://httpbin.org/get');
+        cache.add('/src/images/sf-boat.jpg');
+      });
+  }
+}
+``
