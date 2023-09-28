@@ -38,3 +38,10 @@ MDN Article on the Web App Manifest (includes List of all Properties): https://d
 **Responsive Images (MDN)**: https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images
 **Responsive Images in CSS**: https://css-tricks.com/responsive-images-css/
 **Using CSS Animations**: http://learn.shayhowe.com/advanced-html-css/transitions-animations/
+
+
+
+
+**Introducing Background Sync**: https://developers.google.com/web/updates/2015/12/background-sync
+**A Basic Guide to Background Sync**: https://ponyfoo.com/articles/backgroundsync
+**More about Firebase Cloud Functions:** https://firebase.google.com/docs/functions/
