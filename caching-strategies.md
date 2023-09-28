@@ -1,6 +1,6 @@
 1. **on demand cache** save to cache on some event handler, like caching an article on button click
 
-`
+```javascript
 function onSaveButtonClicked(event) {
   if ('caches' in window) {
     caches.open('user-requested')
@@ -10,11 +10,11 @@ function onSaveButtonClicked(event) {
       });
   }
 }
-`
+```
 
 2. **offline fallback page using caching** if page is offline and the request doesn't match the cached page, we can add a fallback page in the catch block of serviceworker fetch event. Notice catch block of below snippet
 
-`
+```javascript
 self.addEventListener("fetch", event => {
     event.respondWith(
         caches.match(event.request).then(cacheRes => {
@@ -31,7 +31,7 @@ self.addEventListener("fetch", event => {
         }).catch(e => fetch(event.request))
     )
 });
-`
+```
 
 3. **Cache with Network fallback** 
 
@@ -39,7 +39,7 @@ self.addEventListener("fetch", event => {
 
 **con** can result for obsolete resources, shouldnt be used for api calls where data keeps changing frequently.
 
-`
+```javascript
 self.addEventListener("fetch", event => {
     event.respondWith(
         caches.match(event.request).then(cacheRes => {
@@ -62,16 +62,16 @@ self.addEventListener("fetch", event => {
         }).catch(e => fetch(event.request))
     )
 });
-`
+```
 
 4. **Cache only** relies only on cache, doesnt return fallback network, can be used to cache static assets which can always be served from cache
  
-`
+```javascript
 self.addEventListener("fetch", event => {
     event.respondWith(
         caches.match(event.request))
 });
-`
+```
 
 
 
